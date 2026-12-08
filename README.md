@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:0B0B0C,50:2B2417,100:0B0B0C&customColorList=12&section=header" width="100%"/>
 
-# Shaksham Taneja
+# Shaksham Taneja (TC_Shaksham) 
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=2600&pause=1400&color=C9A84C&center=true&vCenter=true&repeat=true&width=560&height=22&lines=Retrieval+hit%401+97.3%25+%C2%B7+confidence-gate+F1+98.4%25;Every+claim+below+is+published%2C+dated%2C+and+verifiable;Ownership+cryptographically+timestamped+on+Bitcoin" />
 
